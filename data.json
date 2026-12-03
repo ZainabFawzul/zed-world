@@ -1,0 +1,93 @@
+{
+ "title": "Zed World",
+ "generated": "2026-12-03",
+ "books": [
+  {
+   "id": "Why Does He Do That",
+   "title": "Why Does He Do That",
+   "short": "Why Does He Do That",
+   "author": "Lundy Bancroft",
+   "status": "read",
+   "rating": 5,
+   "genre": "Psychology",
+   "type": "book",
+   "finished": "",
+   "review": "A harrowing mirror of the reality that I had escaped. My therapist recommended this read, and in some ways it was both validating and disconcerting to see the patterns that defined my relationship so clearly laid out. A playbook for the torment that I experienced for five years.\n\nTo read it is to come face to face that the behavior you tolerated, explained away, swallowed, accepted, made peace with, was and always had been crafted to pin you down and make you subservient. My brain has changed irrevocably following the years of abuse; the way I process, think, conceive of the world and relationships, all of it has twisted.\n\nBut there is hope in recognizing these patterns, to know that what I experienced does not define my future. I have overcome, and you can too.",
+   "quote": "The abuser is afraid of what his partner may discover if she succeeds in getting a respite from his control. She may see how good it feels to live without put-downs and pressure. She may notice that there are other people in the world, both men and women, who respect her and treat her well, and may even observe that some of her female friends are treated as equals by their partners. She may start to think her own thoughts, without him there to monitor her reflections and channel them towards the views he wants her to have. Above all, she might discover how much better off she is without him.",
+   "private": false,
+   "links": []
+  },
+  {
+   "id": "Things Fall Apart",
+   "title": "Things Fall Apart",
+   "short": "Things Fall Apart",
+   "author": "Chinua Achebe",
+   "status": "read",
+   "rating": 3.25,
+   "genre": "Colonialism",
+   "type": "book",
+   "finished": "",
+   "review": "The first half of Things Fall Apart is not a page-turner. The protagonist is not meant to be endearing, but his plight within the context of colonial expansion IS compelling and was the reason I picked up the book. In truth, it was really the second half that I looked forward to, anticipating that once the white man arrives everything would go sideways.\n\nBut the white man's arrival was ultimately secondary to the story. Once I finished, I most appreciated how it approached masculinity and feminity.\n\nAt its core, I'd say this is a novel about toxic masculinity—specifically, the rejection of feminine ideals and what that does to a man, his children, and his society. The protagonist's clan's morality is built on a balance between womanhood and manhood, yet the protagonist willfully cuts out any \"feminine\" emotion or action out of a deep-rooted terror of becoming his father: an untitled, and therefore, in the clan's esteem, a feminine man.\n\nEvery time our protagonist transgresses, he commits a moral/spiritual or \"female\" crime because he takes the most extreme masculine approach in fear of anyone thinking him \"feminine.\"\n\nI see his final act not as defiance, but as a rejection of the masculine. He didn't choose to fight. In the end, he does to his father's religion the exact same thing his son does to his.\n\n3.25/5 for the slow read. But the premise and themes of the book will have you thinking for days.",
+   "quote": "It's true that a child belongs to its father. But when a father beats his child, it seeks sympathy in its mother's hut. A man belongs to his fatherland when things are good and life is sweet. But when there is sorrow and bitterness he finds refuge in his motherland. Your mother is there to protect you. She is buried there. And that is why we say that mother is supreme.",
+   "private": false,
+   "links": []
+  },
+  {
+   "id": "The Handmaid's Tale",
+   "title": "The Handmaid's Tale",
+   "short": "The Handmaid's Tale",
+   "author": "Margaret Atwood",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": []
+  },
+  {
+   "id": "1984",
+   "title": "1984",
+   "short": "1984",
+   "author": "George Orwell",
+   "status": "read",
+   "rating": 4,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "",
+   "review": "1984 adopts a diaristic, worldbuilding-heavy style where very little happens in terms of plot across the first two thirds of the book. The snail's pace feels intentional, built to suffocate you with the abysmal environment. So stark are the conditions of the world that you're lulled into thinking Winston is sympathetic by comparison. But a close examination of his character and he falls apart like wet paper: he's a deeply unsettled individual who treats sexual violence as a tool for subjugation. Perhaps it could be excused if the world seemed to echo his thoughts, but it seems to be entirely \"sex less\" in its persecution.\n\nThe book also hits another speed bump in the form of a political manifesto smuggled into the narrative. While I appreciate the necessity of this choice—since conveying those ideas any other way would undercut the book’s theme that reading, language, and sustained thought are central to freedom—it remains an arduous stretch to get through. Despite that, the passage is just sociopolitical commentary that feels downright chilling in 2026.\n\nMy biggest gripe with the novel, however, is that the romance at the heart of the climax is wholly unconvincing. At no point did I believe Winston and Julia were truly in love; even Winston repeatedly admits it isn’t love, though he claims otherwise. Aside from sleeping together and cursing the Party, they just don't understand each other or even demonstrate genuine devotion. Because their bond feels more like mutual convenience born of desperation than true love, the Party’s doctrine's success hinging on breaking that love doesn't have the emotional weight it could have.\n\n4/5 stars.",
+   "quote": "Nothing was your own except the few cubic centimetres inside your skull.",
+   "private": false,
+   "links": [
+    {
+     "to": "Brave New World",
+     "why": "Two ways to control a society.",
+     "kind": "theme"
+    }
+   ]
+  },
+  {
+   "id": "Brave New World",
+   "title": "Brave New World",
+   "short": "Brave New World",
+   "author": "Aldous Huxley",
+   "status": "read",
+   "rating": 2,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "",
+   "review": "Brave New World is as wide as the ocean and as shallow as a puddle. The prose is all over the place—inconsistent and jarring, filled with comma splices and strange Proper Nouns That Exude False Grandiosity. The worldbuilding is done chiefly by numbering the people, the bottles from which they were brewed, and the number of times a slogan is repeated to them during infancy. If \"show, don't tell\" were a sin, Brave New World would be in hell with the worst of them.\n\nEven if you muddle through all the clunky prose and poor structure, congratulations: you're rewarded with a mess of a plot with very little throughline. For much of the book, you're exploring a deeply hedonistic world addicted to sex and drugs as blockers of genuine thought and connection. It's a scary world in its extremes. Yet at the very climax it teases across its pages, it diverts into a strange discussion about godhood that really feels like Huxley talking to himself through the puppet figures of his characters. Apparently, he wrote BNW in four months—and I daresay you can tell. A red pen and some rumination could have brought real cohesion to this otherwise scattered mess\n\n2/5 stars. I can appreciate its place among the classics, but I lament the poor execution of such a clever idea.",
+   "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
+   "private": false,
+   "links": [
+    {
+     "to": "1984",
+     "why": "Two ways to control a society.",
+     "kind": "theme"
+    }
+   ]
+  }
+ ]
+}
