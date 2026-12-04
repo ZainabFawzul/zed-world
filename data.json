@@ -1,7 +1,28 @@
 {
  "title": "Zed World",
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "books": [
+  {
+   "id": "Politics and English Language",
+   "title": "Politics and English Language",
+   "short": "Politics and English Language",
+   "author": "George Orwell",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "Language",
+   "type": "essay",
+   "finished": "",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": [
+    {
+     "to": "1984",
+     "why": "Language used as a method of political control.",
+     "kind": "author"
+    }
+   ]
+  },
   {
    "id": "Why Does He Do That",
    "title": "Why Does He Do That",
@@ -16,6 +37,32 @@
    "quote": "The abuser is afraid of what his partner may discover if she succeeds in getting a respite from his control. She may see how good it feels to live without put-downs and pressure. She may notice that there are other people in the world, both men and women, who respect her and treat her well, and may even observe that some of her female friends are treated as equals by their partners. She may start to think her own thoughts, without him there to monitor her reflections and channel them towards the views he wants her to have. Above all, she might discover how much better off she is without him.",
    "private": false,
    "links": []
+  },
+  {
+   "id": "The Handmaid's Tale",
+   "title": "The Handmaid's Tale",
+   "short": "The Handmaid's Tale",
+   "author": "Margaret Atwood",
+   "status": "read",
+   "rating": 5,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "",
+   "review": "Here is a haunting masterpiece. It unfolds like blurred vignettes that feel like a real retelling: scattered and messy, grappling for meaning. The journey is a pendulum swing, from knowing what happened in the world to not knowing what happened to the people who matter. It's a journey of hope, despair, and hope again.\n\nThe men are all lukewarm by design. Even Luke, her husband from the before times, reacts with patronizing simplicity when she and every woman in society loses their job and access to money.\n\nThis book, particularly in 2026, is a sharp warning about the slippery slope of complacency. Injustice is prevailed upon and we celebrate by mocking the trials our forebearers underwent \\(the resurgence of the TradWife, as an example\\).  We see this in Offred’s impatience with her activist mother, in the tourists staring at Gilead women like curiosities, and in the detachment of the historians in the final chapter. Familiarity breeds complacency. And when we grow complacent and stop fighting for emancipation, we invite the downward spiral back towards the injustices we thought we'd escaped.",
+   "quote": "There were stories in the newspapers, of course, corpses in ditches or the woods, bludgeoned to death or mutilated, interfered with as they used to say, but they were about other women, and the men who did such things were other men.",
+   "private": false,
+   "links": [
+    {
+     "to": "1984",
+     "why": "Knowledge outlawed to limit power among the oppressed.",
+     "kind": "theme"
+    },
+    {
+     "to": "Brave New World",
+     "why": "Woman's body seen as a vessel for man's needs.",
+     "kind": "theme"
+    }
+   ]
   },
   {
    "id": "Things Fall Apart",
@@ -33,19 +80,30 @@
    "links": []
   },
   {
-   "id": "The Handmaid's Tale",
-   "title": "The Handmaid's Tale",
-   "short": "The Handmaid's Tale",
-   "author": "Margaret Atwood",
-   "status": "currently-reading",
-   "rating": null,
+   "id": "Brave New World",
+   "title": "Brave New World",
+   "short": "Brave New World",
+   "author": "Aldous Huxley",
+   "status": "read",
+   "rating": 2,
    "genre": "Dystopia",
    "type": "book",
    "finished": "",
-   "review": "",
-   "quote": "",
+   "review": "Brave New World is as wide as the ocean and as shallow as a puddle. The prose is all over the place—inconsistent and jarring, filled with comma splices and strange Proper Nouns That Exude False Grandiosity. The worldbuilding is done chiefly by numbering the people, the bottles from which they were brewed, and the number of times a slogan is repeated to them during infancy. If \"show, don't tell\" were a sin, Brave New World would be in hell with the worst of them.\n\nEven if you muddle through all the clunky prose and poor structure, congratulations: you're rewarded with a mess of a plot with very little throughline. For much of the book, you're exploring a deeply hedonistic world addicted to sex and drugs as blockers of genuine thought and connection. It's a scary world in its extremes. Yet at the very climax it teases across its pages, it diverts into a strange discussion about godhood that really feels like Huxley talking to himself through the puppet figures of his characters. Apparently, he wrote BNW in four months—and I daresay you can tell. A red pen and some rumination could have brought real cohesion to this otherwise scattered mess\n\n2/5 stars. I can appreciate its place among the classics, but I lament the poor execution of such a clever idea.",
+   "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
    "private": false,
-   "links": []
+   "links": [
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Woman's body seen as a vessel for man's needs.",
+     "kind": "theme"
+    },
+    {
+     "to": "1984",
+     "why": "Two ways to control a society. 1984 where knowledge is outlawed, and BNW where knowledge is superfluous.",
+     "kind": "theme"
+    }
+   ]
   },
   {
    "id": "1984",
@@ -62,29 +120,18 @@
    "private": false,
    "links": [
     {
-     "to": "Brave New World",
-     "why": "Two ways to control a society.",
-     "kind": "theme"
-    }
-   ]
-  },
-  {
-   "id": "Brave New World",
-   "title": "Brave New World",
-   "short": "Brave New World",
-   "author": "Aldous Huxley",
-   "status": "read",
-   "rating": 2,
-   "genre": "Dystopia",
-   "type": "book",
-   "finished": "",
-   "review": "Brave New World is as wide as the ocean and as shallow as a puddle. The prose is all over the place—inconsistent and jarring, filled with comma splices and strange Proper Nouns That Exude False Grandiosity. The worldbuilding is done chiefly by numbering the people, the bottles from which they were brewed, and the number of times a slogan is repeated to them during infancy. If \"show, don't tell\" were a sin, Brave New World would be in hell with the worst of them.\n\nEven if you muddle through all the clunky prose and poor structure, congratulations: you're rewarded with a mess of a plot with very little throughline. For much of the book, you're exploring a deeply hedonistic world addicted to sex and drugs as blockers of genuine thought and connection. It's a scary world in its extremes. Yet at the very climax it teases across its pages, it diverts into a strange discussion about godhood that really feels like Huxley talking to himself through the puppet figures of his characters. Apparently, he wrote BNW in four months—and I daresay you can tell. A red pen and some rumination could have brought real cohesion to this otherwise scattered mess\n\n2/5 stars. I can appreciate its place among the classics, but I lament the poor execution of such a clever idea.",
-   "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
-   "private": false,
-   "links": [
+     "to": "Politics and English Language",
+     "why": "Language used as a method of political control.",
+     "kind": "author"
+    },
     {
-     "to": "1984",
-     "why": "Two ways to control a society.",
+     "to": "The Handmaid's Tale",
+     "why": "Knowledge outlawed to limit power among the oppressed.",
+     "kind": "theme"
+    },
+    {
+     "to": "Brave New World",
+     "why": "Two ways to control a society. 1984 where knowledge is outlawed, and BNW where knowledge is superfluous.",
      "kind": "theme"
     }
    ]
