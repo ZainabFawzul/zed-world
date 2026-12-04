@@ -3,6 +3,27 @@
  "generated": "2026-12-04",
  "books": [
   {
+   "id": "The Grand Inquisitor",
+   "title": "The Grand Inquisitor",
+   "short": "The Grand Inquisitor",
+   "author": "Fyodor Dostoyevsky",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "",
+   "type": "essay",
+   "finished": "",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": [
+    {
+     "to": "Brave New World",
+     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs?",
+     "kind": "theme"
+    }
+   ]
+  },
+  {
    "id": "Politics and English Language",
    "title": "Politics and English Language",
    "short": "Politics and English Language",
@@ -93,6 +114,11 @@
    "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
    "private": false,
    "links": [
+    {
+     "to": "The Grand Inquisitor",
+     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs?",
+     "kind": "theme"
+    },
     {
      "to": "The Handmaid's Tale",
      "why": "Woman's body seen as a vessel for man's needs.",
