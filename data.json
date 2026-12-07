@@ -3,6 +3,30 @@
  "generated": "2026-12-07",
  "books": [
   {
+   "id": "Untitled",
+   "title": "Untitled",
+   "short": "Untitled",
+   "author": "Neil Postman",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": [
+    {
+     "to": "1984",
+     "why": ""
+    },
+    {
+     "to": "Brave New World",
+     "why": ""
+    }
+   ]
+  },
+  {
    "id": "The Ones Who Walk Away From Omelas",
    "title": "The Ones Who Walk Away From Omelas",
    "short": "The Ones Who Walk Away From Omelas",
@@ -156,6 +180,10 @@
    "private": false,
    "links": [
     {
+     "to": "Untitled",
+     "why": ""
+    },
+    {
      "to": "The Ones Who Walk Away From Omelas",
      "why": "Both societies achieve peace through the complete dehumanization and abuse of others within the society (Basement Child vs the Epsilons), who are conditioned and sacrificed to create a happy society for the upper crust.",
      "kind": "theme"
@@ -191,6 +219,10 @@
    "quote": "Nothing was your own except the few cubic centimetres inside your skull.",
    "private": false,
    "links": [
+    {
+     "to": "Untitled",
+     "why": ""
+    },
     {
      "to": "The Ones Who Walk Away From Omelas",
      "why": "The Party uses torture and surveillance to force citizens into doublethink (knowing something is false/monstrous while simultaneously accepting it as correct), which is exactly what happens in Omelas where the citizens voluntarily perform doublethink to rationalize the atrocity committed against the Basement Child.",
