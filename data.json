@@ -12,10 +12,16 @@
    "genre": "Dystopia",
    "type": "essay",
    "finished": "",
-   "review": "A quick exploration of a utopian society that is actuality a dystopia. I particularly appreciated the gradual reveal and the conversational tone. It felt like a chat over coffee over a long lecture.\n\nWhat bumped this story up to 4.5 was that LeGuin could have chosen to end on a note where the citizens of Omelas accept the great burden of the Basement Child and do nothing about it. To dehumanize one being for the good of the many. Instead LeGuin shows us that there are those who walk away from a perfect society that tortures one being  in search of a perfect world that does not. They may never find answers, they may never create the perfect world, but they are in pursuit of it. And it is that pursuit that sparks hope.",
+   "review": "A brief exploration of a utopian society that is actuality a dystopia. The conversational tone makes you feel almost complicit in Omelas, making the gradual reveal into the horror behind it all the more impactful.\n\nLeGuin could have chosen to end the story where the citizens of Omelas accept the great burden of the Basement Child and do nothing about it. To dehumanize one being for the good of the many. Instead LeGuin shows us that there are those who walk away from a perfect society that tortures one being  in search of a perfect world that does not. They may never find answers, they may never create the perfect world, but they are in pursuit of it. And it is that pursuit that sparks hope.",
    "quote": "The trouble is that we have a bad habit, encouraged by pedants and sophisticates, of considering happiness as something rather stupid. Only pain is intellectual, only evil interesting.",
    "private": false,
-   "links": []
+   "links": [
+    {
+     "to": "The Handmaid's Tale",
+     "why": "",
+     "kind": "theme"
+    }
+   ]
   },
   {
    "id": "The Grand Inquisitor",
@@ -74,7 +80,7 @@
    "genre": "Psychology",
    "type": "book",
    "finished": "",
-   "review": "A harrowing mirror of the reality that I had escaped. My therapist recommended this read, and in some ways it was both validating and disconcerting to see the patterns that defined my relationship so clearly laid out. A playbook for the torment that I experienced for five years.\n\nTo read it is to come face to face that the behavior you tolerated, explained away, swallowed, accepted, made peace with, was and always had been crafted to pin you down and make you subservient. My brain has changed irrevocably following the years of abuse; the way I process, think, conceive of the world and relationships, all of it has twisted.\n\nBut there is hope in recognizing these patterns, to know that what I experienced does not define my future. I have overcome, and you can too.",
+   "review": "A harrowing mirror of the reality that I had escaped. My therapist recommended this read, and in some ways it was both validating and disconcerting to see the patterns that defined my relationship so clearly laid out. A playbook for the torment that I experienced for five years.\n\nTo read it is to come face to face that the behavior you tolerated, explained away, swallowed, accepted, made peace with--was and always had been crafted to pin you down and make you subservient. My brain has changed irrevocably following the years of abuse; the way I process, think, conceive of the world and relationships, all of it has twisted.\n\nBut there is hope in recognizing these patterns, to know that what I experienced does not define my future. I have overcome, and you can too.",
    "quote": "The abuser is afraid of what his partner may discover if she succeeds in getting a respite from his control. She may see how good it feels to live without put-downs and pressure. She may notice that there are other people in the world, both men and women, who respect her and treat her well, and may even observe that some of her female friends are treated as equals by their partners. She may start to think her own thoughts, without him there to monitor her reflections and channel them towards the views he wants her to have. Above all, she might discover how much better off she is without him.",
    "private": false,
    "links": []
@@ -93,6 +99,11 @@
    "quote": "There were stories in the newspapers, of course, corpses in ditches or the woods, bludgeoned to death or mutilated, interfered with as they used to say, but they were about other women, and the men who did such things were other men.",
    "private": false,
    "links": [
+    {
+     "to": "The Ones Who Walk Away From Omelas",
+     "why": "",
+     "kind": "theme"
+    },
     {
      "to": "1984",
      "why": "Knowledge outlawed to limit power among the oppressed.",
