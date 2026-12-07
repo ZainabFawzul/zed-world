@@ -3,22 +3,42 @@
  "generated": "2026-12-07",
  "books": [
   {
+   "id": "The Ones Who Walk Away From Omelas",
+   "title": "The Ones Who Walk Away From Omelas",
+   "short": "The Ones Who Walk Away From Omelas",
+   "author": "Ursula K. LeGuin",
+   "status": "read",
+   "rating": 4.5,
+   "genre": "Dystopia",
+   "type": "essay",
+   "finished": "",
+   "review": "",
+   "quote": "The trouble is that we have a bad habit, encouraged by pedants and sophisticates, of considering happiness as something rather stupid. Only pain is intellectual, only evil interesting.",
+   "private": false,
+   "links": []
+  },
+  {
    "id": "The Grand Inquisitor",
    "title": "The Grand Inquisitor",
    "short": "The Grand Inquisitor",
    "author": "Fyodor Dostoyevsky",
-   "status": "currently-reading",
+   "status": "read",
    "rating": 4,
    "genre": "Dystopia",
    "type": "essay",
    "finished": "",
-   "review": "A concise but comprehensive exploration of human agency vs fulfillment. It breaks down the concept of human agency into three components: bread (sustenance), miracle (spirituality) and authority (leadership). It presents",
-   "quote": "",
+   "review": "A concise but comprehensive exploration of human agency vs fulfillment. It breaks down the concept of human agency into three components: bread (sustenance), miracle (spirituality) and authority (leadership). It presents a one-sided argument endorsing authoritative leadership, however the reader is left feeling uncertain given the spokesperson for it is a corrupted inquisitor.\n\nThe inquisitor is a fascinating character because of his twisted compassion. While an individual can be justified by their intentions, when their actions become bureaucratic and large scale, they become an institution. And institutions do not have intentions, they only have actions.",
+   "quote": "The day must come when men will understand that freedom and daily bread enough to satisfy are all unthinkable and can never be had together, as men will never be able to fairly divide the two among themselves.",
    "private": false,
    "links": [
     {
      "to": "Brave New World",
      "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs? A much better exploration of human free will vs suffering than BNW.",
+     "kind": "theme"
+    },
+    {
+     "to": "1984",
+     "why": "Massive bureaucratic endeavors to fulfil the institution's vision of human needs that ends up running on rigidity rather than compassion.",
      "kind": "theme"
     }
    ]
@@ -145,6 +165,11 @@
    "quote": "Nothing was your own except the few cubic centimetres inside your skull.",
    "private": false,
    "links": [
+    {
+     "to": "The Grand Inquisitor",
+     "why": "Massive bureaucratic endeavors to fulfil the institution's vision of human needs that ends up running on rigidity rather than compassion.",
+     "kind": "theme"
+    },
     {
      "to": "Politics and English Language",
      "why": "Language used as a method of political control.",
