@@ -1,6 +1,6 @@
 {
  "title": "Zed World",
- "generated": "2026-12-04",
+ "generated": "2026-12-07",
  "books": [
   {
    "id": "The Grand Inquisitor",
@@ -8,17 +8,17 @@
    "short": "The Grand Inquisitor",
    "author": "Fyodor Dostoyevsky",
    "status": "currently-reading",
-   "rating": null,
+   "rating": 4,
    "genre": "Dystopia",
    "type": "essay",
    "finished": "",
-   "review": "",
+   "review": "A concise but comprehensive exploration of human agency vs fulfillment. It breaks down the concept of human agency into three components: bread (sustenance), miracle (spirituality) and authority (leadership). It presents",
    "quote": "",
    "private": false,
    "links": [
     {
      "to": "Brave New World",
-     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs?",
+     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs? A much better exploration of human free will vs suffering than BNW.",
      "kind": "theme"
     }
    ]
@@ -116,7 +116,7 @@
    "links": [
     {
      "to": "The Grand Inquisitor",
-     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs?",
+     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs? A much better exploration of human free will vs suffering than BNW.",
      "kind": "theme"
     },
     {
