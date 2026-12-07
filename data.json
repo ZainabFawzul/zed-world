@@ -3,14 +3,14 @@
  "generated": "2026-12-07",
  "books": [
   {
-   "id": "Untitled",
-   "title": "Untitled",
-   "short": "Untitled",
+   "id": "Amusing Ourselves to Death",
+   "title": "Amusing Ourselves to Death",
+   "short": "Amusing Ourselves to Death",
    "author": "Neil Postman",
-   "status": "currently-reading",
-   "rating": null,
+   "status": "read",
+   "rating": 3,
    "genre": "Dystopia",
-   "type": "book",
+   "type": "essay",
    "finished": "",
    "review": "",
    "quote": "",
@@ -180,7 +180,7 @@
    "private": false,
    "links": [
     {
-     "to": "Untitled",
+     "to": "Amusing Ourselves to Death",
      "why": ""
     },
     {
@@ -220,7 +220,7 @@
    "private": false,
    "links": [
     {
-     "to": "Untitled",
+     "to": "Amusing Ourselves to Death",
      "why": ""
     },
     {
