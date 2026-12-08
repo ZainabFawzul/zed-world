@@ -18,12 +18,13 @@
    "links": [
     {
      "to": "1984",
-     "why": "Postman denies that Orwell's dystopia",
+     "why": "Postman explains that Orwell's vision of the future is unlikely.",
      "kind": "context"
     },
     {
      "to": "Brave New World",
-     "why": ""
+     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
+     "kind": "context"
     }
    ]
   },
@@ -182,7 +183,8 @@
    "links": [
     {
      "to": "Amusing Ourselves to Death",
-     "why": ""
+     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
+     "kind": "context"
     },
     {
      "to": "The Ones Who Walk Away From Omelas",
@@ -222,7 +224,7 @@
    "links": [
     {
      "to": "Amusing Ourselves to Death",
-     "why": "Postman denies that Orwell's dystopia",
+     "why": "Postman explains that Orwell's vision of the future is unlikely.",
      "kind": "context"
     },
     {
