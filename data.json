@@ -3,6 +3,21 @@
  "generated": "2026-12-08",
  "books": [
   {
+   "id": "Untitled",
+   "title": "Untitled",
+   "short": "Untitled",
+   "author": "",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "",
+   "type": "book",
+   "finished": "",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": []
+  },
+  {
    "id": "Amusing Ourselves to Death",
    "title": "Amusing Ourselves to Death",
    "short": "Amusing Ourselves to Death",
