@@ -3,19 +3,25 @@
  "generated": "2026-12-08",
  "books": [
   {
-   "id": "Untitled",
-   "title": "Untitled",
-   "short": "Untitled",
-   "author": "",
+   "id": "The Lion Women of Tehran",
+   "title": "The Lion Women of Tehran",
+   "short": "The Lion Women of Tehran",
+   "author": "Marjan Kamali",
    "status": "currently-reading",
    "rating": null,
-   "genre": "",
+   "genre": "Domestic Conflict",
    "type": "book",
    "finished": "",
    "review": "",
    "quote": "",
    "private": false,
-   "links": []
+   "links": [
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead.",
+     "kind": "context"
+    }
+   ]
   },
   {
    "id": "Amusing Ourselves to Death",
@@ -150,6 +156,11 @@
    "quote": "There were stories in the newspapers, of course, corpses in ditches or the woods, bludgeoned to death or mutilated, interfered with as they used to say, but they were about other women, and the men who did such things were other men.",
    "private": false,
    "links": [
+    {
+     "to": "The Lion Women of Tehran",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead.",
+     "kind": "context"
+    },
     {
      "to": "The Ones Who Walk Away From Omelas",
      "why": "Omelas functions because citizens rationalize the abuse. Gilead runs on the same rationalization that handmaids are a necessary evil to save a dying society.",
