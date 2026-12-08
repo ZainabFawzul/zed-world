@@ -1,24 +1,25 @@
 {
  "title": "Zed World",
- "generated": "2026-12-07",
+ "generated": "2026-12-08",
  "books": [
   {
    "id": "Amusing Ourselves to Death",
    "title": "Amusing Ourselves to Death",
    "short": "Amusing Ourselves to Death",
    "author": "Neil Postman",
-   "status": "currently-reading",
+   "status": "read",
    "rating": 3,
    "genre": "Dystopia",
    "type": "essay",
    "finished": "",
-   "review": "",
-   "quote": "",
+   "review": "This book rings just as true in our age of algorithms and social media as it did in the time of television, and it'll  likely stay relevant long after the world moves on to whatever form of knowledge distribution comes next.\n\n​But after laying out a sharp, compelling premise early on, the book repeatedly circles back over the exact same thing across multiple chapters. The reading is padded with examples and tangents that feel like byroads in a labyrinth we’ve already traversed several times, all leading toward cheese we’ve already eaten. Combined with a dreary, monotonous academic style, staying focused was a challenge.\n\n​But I genuinely appreciated the message and its staying power, even if getting through the prose felt like a slog.\n\n​3/5 stars.",
+   "quote": "Theirs was a \"language\" that denied interconnectedness, proceeded without context, argued the irrelevance of history, explained nothing, and offered fascination in place of complexity and coherence. Theirs was a duet of image and instancy, and together they played the tune of a new kind of public discourse in America.",
    "private": false,
    "links": [
     {
      "to": "1984",
-     "why": ""
+     "why": "Postman denies that Orwell's dystopia",
+     "kind": "context"
     },
     {
      "to": "Brave New World",
@@ -221,7 +222,8 @@
    "links": [
     {
      "to": "Amusing Ourselves to Death",
-     "why": ""
+     "why": "Postman denies that Orwell's dystopia",
+     "kind": "context"
     },
     {
      "to": "The Ones Who Walk Away From Omelas",
