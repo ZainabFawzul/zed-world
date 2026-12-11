@@ -1,6 +1,6 @@
 {
  "title": "Zed World",
- "generated": "2026-12-09",
+ "generated": "2026-12-11",
  "books": [
   {
    "id": "The Lion Women of Tehran",
@@ -14,7 +14,7 @@
    "finished": "",
    "added": "2026-12-08",
    "review": "",
-   "quote": "",
+   "quote": "Someday, you and me-we'll do great things. We'll live life for ourselves. And we will help others. We are cubs now, maybe. But we will grow to be lionesses. Strong women who make things happen.",
    "private": false,
    "links": [
     {
@@ -127,7 +127,7 @@
    "links": [
     {
      "to": "1984",
-     "why": "Language used as a method of political control.",
+     "why": "This is the basis of the fictional language of Newspeak in which words are usedd as a method of political control.",
      "kind": "author"
     }
    ]
@@ -275,7 +275,7 @@
     },
     {
      "to": "Politics and English Language",
-     "why": "Language used as a method of political control.",
+     "why": "This is the basis of the fictional language of Newspeak in which words are usedd as a method of political control.",
      "kind": "author"
     },
     {
