@@ -3,23 +3,55 @@
  "generated": "2026-12-11",
  "books": [
   {
-   "id": "The Lion Women of Tehran",
-   "title": "The Lion Women of Tehran",
-   "short": "The Lion Women of Tehran",
-   "author": "Marjan Kamali",
+   "id": "Woman at Point Zero",
+   "title": "Woman at Point Zero",
+   "short": "Woman at Point Zero",
+   "author": "Nawal El Saadawi",
    "status": "currently-reading",
    "rating": null,
    "genre": "Domestic Conflict",
    "type": "book",
    "finished": "",
-   "added": "2026-12-08",
+   "added": "2026-12-11",
    "review": "",
-   "quote": "Someday, you and me-we'll do great things. We'll live life for ourselves. And we will help others. We are cubs now, maybe. But we will grow to be lionesses. Strong women who make things happen.",
+   "quote": "",
    "private": false,
    "links": [
     {
      "to": "The Handmaid's Tale",
-     "why": "Atwood was inspired by the events in Iran when writing Gilead.",
+     "why": "Inspired by similar events.",
+     "kind": "context"
+    },
+    {
+     "to": "The Lion Women of Tehran",
+     "why": "Similar geopolitical context.",
+     "kind": "context"
+    }
+   ]
+  },
+  {
+   "id": "The Lion Women of Tehran",
+   "title": "The Lion Women of Tehran",
+   "short": "The Lion Women of Tehran",
+   "author": "Marjan Kamali",
+   "status": "read",
+   "rating": 4,
+   "genre": "Domestic Conflict",
+   "type": "book",
+   "finished": "2026-12-11",
+   "added": "2026-12-08",
+   "review": "​If the novel had been told through Homa’s eyes, we'd have a heroic dissident enduring torture to fight against oppression. Instead, for most of the book, Kamali traps you inside the mind of an insipid person who enabled the dictatorship out of sheer stupidity and cowardice. Ellie is the unfortunate personification of how ordinary, self-absorbed, \"apolitical\" people become collaborators that enable an authoritarian state. She doesn't hate Homa (and those without rights), she just cares more about her own hurt feelings and her social standing than she does about truth or justice. In our world, the Ellies of society rarely grovel or pay for the wreckage they cause. In fact they build comfortable lives and create a version of history where they were misunderstood and the victims.\n​\nNeedless to say, I did not like Ellie, nor did I feel her forgiveness or redemption were deserved.\n\nWhat kept me going was Homa. Stepping into her perspective at the end strips away all of Ellie’s petty excuses and forces you to sit with the grief that there is no real happy ending to be had. Homa endures prison, torture, and decades of dangerous resistance in Iran while Ellie lives safely abroad. Reading it made me reflect deeply on my own place as a woman. How easily we can forget the cost of our freedom across generations! Even while we inherit the victories our mothers' cries won for us, even while we stand on the sacrifices of the women who bled for us. Still, we are cubs to their lionesses, and one day we will take up their crowns.\n\n4.5/5.",
+   "quote": "Someday, you and me-we'll do great things. We'll live life for ourselves. And we will help others. We are cubs now, maybe. But we will grow to be lionesses. Strong women who make things happen.",
+   "private": false,
+   "links": [
+    {
+     "to": "Woman at Point Zero",
+     "why": "Similar geopolitical context.",
+     "kind": "context"
+    },
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
      "kind": "context"
     }
    ]
@@ -164,8 +196,13 @@
    "private": false,
    "links": [
     {
+     "to": "Woman at Point Zero",
+     "why": "Inspired by similar events.",
+     "kind": "context"
+    },
+    {
      "to": "The Lion Women of Tehran",
-     "why": "Atwood was inspired by the events in Iran when writing Gilead.",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
      "kind": "context"
     },
     {
