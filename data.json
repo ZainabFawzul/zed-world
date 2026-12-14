@@ -3,6 +3,22 @@
  "generated": "2026-12-14",
  "books": [
   {
+   "id": "Kim Ji-Young, Born 1982",
+   "title": "Kim Ji-Young, Born 1982",
+   "short": "Kim Ji-Young, Born 1982",
+   "author": "",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "Womanhood",
+   "type": "book",
+   "finished": "",
+   "added": "2026-12-14",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": []
+  },
+  {
    "id": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
    "title": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
    "short": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
@@ -19,11 +35,13 @@
    "links": [
     {
      "to": "The Handmaid's Tale",
-     "why": ""
+     "why": "The article explains how the reality of what Atwood wrote is now eerily manifesting through years of feminist ambivalence.",
+     "kind": "context"
     },
     {
      "to": "The Lion Women of Tehran",
-     "why": ""
+     "why": "Shows that when people stop fighting for their rights and accepting the status quo, it begins to regress and affect everyone.",
+     "kind": "theme"
     }
    ]
   },
@@ -172,7 +190,8 @@
    "links": [
     {
      "to": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
-     "why": ""
+     "why": "Shows that when people stop fighting for their rights and accepting the status quo, it begins to regress and affect everyone.",
+     "kind": "theme"
     },
     {
      "to": "The Master’s Tools Will Never Dismantle the Master’s House",
@@ -257,7 +276,8 @@
    "links": [
     {
      "to": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
-     "why": ""
+     "why": "The article explains how the reality of what Atwood wrote is now eerily manifesting through years of feminist ambivalence.",
+     "kind": "context"
     },
     {
      "to": "The Master’s Tools Will Never Dismantle the Master’s House",
