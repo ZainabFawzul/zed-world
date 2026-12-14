@@ -1,87 +1,127 @@
 {
  "title": "Zed World",
- "generated": "2026-12-11",
+ "generated": "2026-12-14",
  "books": [
+  {
+   "id": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
+   "title": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
+   "short": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
+   "author": "Rebecca Traister",
+   "status": "read",
+   "rating": 4,
+   "genre": "Womanhood",
+   "type": "article",
+   "finished": "2026-12-12",
+   "added": "2026-12-14",
+   "review": "",
+   "quote": "The unwillingness of the next generation to defend the feminist legacy is part of what led to its undoing. [...] The attitudes that undergird backlash sentiment: that expansion of rights and opportunity for women are now so established that they are in no realistic danger of rollback. Therefore, those who continue to lodge complaints about the distance still to be traveled can be cast as greedy, whiny, spoilt children.",
+   "private": false,
+   "links": [
+    {
+     "to": "The Handmaid's Tale",
+     "why": ""
+    },
+    {
+     "to": "The Lion Women of Tehran",
+     "why": ""
+    }
+   ]
+  },
+  {
+   "id": "The Master’s Tools Will Never Dismantle the Master’s House",
+   "title": "The Master’s Tools Will Never Dismantle the Master’s House",
+   "short": "The Master’s Tools Will Never Dismantle the Master’s House",
+   "author": "Audre Lorde",
+   "status": "read",
+   "rating": 4,
+   "genre": "Womanhood",
+   "type": "essay",
+   "finished": "2026-12-12",
+   "added": "2026-12-14",
+   "review": "A stirring and moving essay and speech.",
+   "quote": "As women, we have been taught either to ignore our differences, or to view them as causes for separation and suspicion rather than as forces for change. [...] Women of today are still being called upon to stretch across the gap of male ignorance and to educated men as to our existence and our needs. This is an old and primary tool of all oppressors to keep the oppressed occupied with the master’s concerns.",
+   "private": false,
+   "links": [
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Women divided by role in Gilead see each other a adversaries and enemies, which is what Gilead uses to enforce these roles in a circular tragedy.",
+     "kind": "theme"
+    },
+    {
+     "to": "The Lion Women of Tehran",
+     "why": "Women of upper class and lower class each lack the same rights, but the upper class women are deluded into upholding the oppressive regime because of the meagre privileges they get.",
+     "kind": "theme"
+    },
+    {
+     "to": "Woman at Point Zero",
+     "why": "A woman who performs according to the \"honourable\" defined by men will never in fact be anything more than a tool for them, and it is not enough to break the oppression they've built their entire society around.",
+     "kind": "theme"
+    }
+   ]
+  },
   {
    "id": "Woman at Point Zero",
    "title": "Woman at Point Zero",
    "short": "Woman at Point Zero",
    "author": "Nawal El Saadawi",
-   "status": "currently-reading",
-   "rating": null,
-   "genre": "Domestic Conflict",
+   "status": "read",
+   "rating": 3,
+   "genre": "Womanhood",
    "type": "book",
-   "finished": "",
+   "finished": "2026-12-12",
    "added": "2026-12-11",
-   "review": "",
-   "quote": "",
+   "review": "This book had all the ingredients of a devastating, unforgettable story, but the execution \\(pun unintended\\) left me ambivalent. On a plot level, Firdaus’s life is gripping and exposes the brutal realities girls and women face.\n\nThe book makes it clear that we live in a man's world, and that no matter how hard a woman tries to break through or redefine herself, she is still forced to operate within the confines men have set. In that way, Firdaus’s choice to live as a \"fallen woman\" becomes her radical form of honor. She refuses to play into a system where women beg men for validation and derive meaning from their relationship to men. Instead she strips relationships with men down to pure transactions, extracting money from them and turning it into her own power.\n\nDespite the gripping premise, the storytelling feels meandering, repetitive, and overly abstract exactly in the moments where brutal detail could send home the devastation. The metaphoric overuse of eyes feels almost humorous.\n​\nSo while I felt deep sympathy for the horrific events Firdaus endured, I had trouble connecting with her as a character, leaving a story that should have been deeply moving feeling bland.\n\n​Finally, the switch at the end to the psychiatrist narrator claiming that Firdaus had more courage than her felt heavy handed and overdone. Maybe it's a translation issue.\n\n3/5. Overall, I respect the power of the premise and what the novel set out to say, even if it lacked spark.",
+   "quote": "That men force women to sell their bodies at a price, and that the lowest paid body is that of a wife. All women are prostitutes of one kind or another.",
    "private": false,
    "links": [
     {
+     "to": "The Master’s Tools Will Never Dismantle the Master’s House",
+     "why": "A woman who performs according to the \"honourable\" defined by men will never in fact be anything more than a tool for them, and it is not enough to break the oppression they've built their entire society around.",
+     "kind": "theme"
+    },
+    {
      "to": "The Handmaid's Tale",
-     "why": "Inspired by similar events.",
+     "why": "Gilead broke down the role of women into sectors, and similarly, the woman is defined by the purpose of their body in Point Zero.",
      "kind": "context"
     },
     {
      "to": "The Lion Women of Tehran",
-     "why": "Similar geopolitical context.",
+     "why": "Despite women having excellent skills, they are ultimately relegated into roles \"approved\" by men.",
      "kind": "context"
     }
    ]
   },
   {
-   "id": "The Lion Women of Tehran",
-   "title": "The Lion Women of Tehran",
-   "short": "The Lion Women of Tehran",
-   "author": "Marjan Kamali",
+   "id": "Why Does He Do That",
+   "title": "Why Does He Do That",
+   "short": "Why Does He Do That",
+   "author": "Lundy Bancroft",
    "status": "read",
-   "rating": 4,
-   "genre": "Domestic Conflict",
+   "rating": 5,
+   "genre": "Psychology",
    "type": "book",
-   "finished": "2026-12-11",
-   "added": "2026-12-08",
-   "review": "​If the novel had been told through Homa’s eyes, we'd have a heroic dissident enduring torture to fight against oppression. Instead, for most of the book, Kamali traps you inside the mind of an insipid person who enabled the dictatorship out of sheer stupidity and cowardice. Ellie is the unfortunate personification of how ordinary, self-absorbed, \"apolitical\" people become collaborators that enable an authoritarian state. She doesn't hate Homa (and those without rights), she just cares more about her own hurt feelings and her social standing than she does about truth or justice. In our world, the Ellies of society rarely grovel or pay for the wreckage they cause. In fact they build comfortable lives and create a version of history where they were misunderstood and the victims.\n​\nNeedless to say, I did not like Ellie, nor did I feel her forgiveness or redemption were deserved.\n\nWhat kept me going was Homa. Stepping into her perspective at the end strips away all of Ellie’s petty excuses and forces you to sit with the grief that there is no real happy ending to be had. Homa endures prison, torture, and decades of dangerous resistance in Iran while Ellie lives safely abroad. Reading it made me reflect deeply on my own place as a woman. How easily we can forget the cost of our freedom across generations! Even while we inherit the victories our mothers' cries won for us, even while we stand on the sacrifices of the women who bled for us. Still, we are cubs to their lionesses, and one day we will take up their crowns.\n\n4.5/5.",
-   "quote": "Someday, you and me-we'll do great things. We'll live life for ourselves. And we will help others. We are cubs now, maybe. But we will grow to be lionesses. Strong women who make things happen.",
+   "finished": "2026-11-13",
+   "added": "2026-12-03",
+   "review": "A harrowing mirror of the reality that I had escaped. My therapist recommended this read, and in some ways it was both validating and disconcerting to see the patterns that defined my relationship so clearly laid out. A playbook for the torment that I experienced for five years.\n\nTo read it is to come face to face that the behavior you tolerated, explained away, swallowed, accepted, made peace with--was and always had been crafted to pin you down and make you subservient. My brain has changed irrevocably following the years of abuse; the way I process, think, conceive of the world and relationships, all of it has twisted.\n\nBut there is hope in recognizing these patterns, to know that what I experienced does not define my future. I have overcome, and you can too.",
+   "quote": "The abuser is afraid of what his partner may discover if she succeeds in getting a respite from his control. She may see how good it feels to live without put-downs and pressure. She may notice that there are other people in the world, both men and women, who respect her and treat her well, and may even observe that some of her female friends are treated as equals by their partners. She may start to think her own thoughts, without him there to monitor her reflections and channel them towards the views he wants her to have. Above all, she might discover how much better off she is without him.",
    "private": false,
-   "links": [
-    {
-     "to": "Woman at Point Zero",
-     "why": "Similar geopolitical context.",
-     "kind": "context"
-    },
-    {
-     "to": "The Handmaid's Tale",
-     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
-     "kind": "context"
-    }
-   ]
+   "links": []
   },
   {
-   "id": "Amusing Ourselves to Death",
-   "title": "Amusing Ourselves to Death",
-   "short": "Amusing Ourselves to Death",
-   "author": "Neil Postman",
+   "id": "Things Fall Apart",
+   "title": "Things Fall Apart",
+   "short": "Things Fall Apart",
+   "author": "Chinua Achebe",
    "status": "read",
-   "rating": 3,
-   "genre": "Dystopia",
-   "type": "essay",
-   "finished": "2026-12-08",
-   "added": "2026-12-07",
-   "review": "This book rings just as true in our age of algorithms and social media as it did in the time of television, and it'll  likely stay relevant long after the world moves on to whatever form of knowledge distribution comes next.\n\n​But after laying out a sharp, compelling premise early on, the book repeatedly circles back over the exact same thing across multiple chapters. The reading is padded with examples and tangents that feel like byroads in a labyrinth we’ve already traversed several times, all leading toward cheese we’ve already eaten. Combined with a dreary, monotonous academic style, staying focused was a challenge.\n\n​But I genuinely appreciated the message and its staying power, even if getting through the prose felt like a slog.\n\n​3/5 stars.",
-   "quote": "Theirs was a \"language\" that denied interconnectedness, proceeded without context, argued the irrelevance of history, explained nothing, and offered fascination in place of complexity and coherence. Theirs was a duet of image and instancy, and together they played the tune of a new kind of public discourse in America.",
+   "rating": 3.25,
+   "genre": "Colonialism",
+   "type": "book",
+   "finished": "2026-11-25",
+   "added": "2026-12-03",
+   "review": "The first half of Things Fall Apart is not a page-turner. The protagonist is not meant to be endearing, but his plight within the context of colonial expansion IS compelling and was the reason I picked up the book. In truth, it was really the second half that I looked forward to, anticipating that once the white man arrives everything would go sideways.\n\nBut the white man's arrival was ultimately secondary to the story. Once I finished, I most appreciated how it approached masculinity and feminity.\n\nAt its core, I'd say this is a novel about toxic masculinity—specifically, the rejection of feminine ideals and what that does to a man, his children, and his society. The protagonist's clan's morality is built on a balance between womanhood and manhood, yet the protagonist willfully cuts out any \"feminine\" emotion or action out of a deep-rooted terror of becoming his father: an untitled, and therefore, in the clan's esteem, a feminine man.\n\nEvery time our protagonist transgresses, he commits a moral/spiritual or \"female\" crime because he takes the most extreme masculine approach in fear of anyone thinking him \"feminine.\"\n\nI see his final act not as defiance, but as a rejection of the masculine. He didn't choose to fight. In the end, he does to his father's religion the exact same thing his son does to his.\n\n3.25/5 for the slow read. But the premise and themes of the book will have you thinking for days.",
+   "quote": "It's true that a child belongs to its father. But when a father beats his child, it seeks sympathy in its mother's hut. A man belongs to his fatherland when things are good and life is sweet. But when there is sorrow and bitterness he finds refuge in his motherland. Your mother is there to protect you. She is buried there. And that is why we say that mother is supreme.",
    "private": false,
-   "links": [
-    {
-     "to": "1984",
-     "why": "Postman explains that Orwell's vision of the future is unlikely.",
-     "kind": "context"
-    },
-    {
-     "to": "Brave New World",
-     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
-     "kind": "context"
-    }
-   ]
+   "links": []
   },
   {
    "id": "The Ones Who Walk Away From Omelas",
@@ -116,6 +156,64 @@
    ]
   },
   {
+   "id": "The Lion Women of Tehran",
+   "title": "The Lion Women of Tehran",
+   "short": "The Lion Women of Tehran",
+   "author": "Marjan Kamali",
+   "status": "read",
+   "rating": 4,
+   "genre": "Domestic Conflict",
+   "type": "book",
+   "finished": "2026-12-11",
+   "added": "2026-12-08",
+   "review": "​If the novel had been told through Homa’s eyes, we'd have a heroic dissident enduring torture to fight against oppression. Instead, for most of the book, Kamali traps you inside the mind of an insipid person who enabled the dictatorship out of sheer stupidity and cowardice. Ellie is the unfortunate personification of how ordinary, self-absorbed, \"apolitical\" people become collaborators that enable an authoritarian state. She doesn't hate Homa (and those without rights), she just cares more about her own hurt feelings and her social standing than she does about truth or justice. In our world, the Ellies of society rarely grovel or pay for the wreckage they cause. In fact they build comfortable lives and create a version of history where they were misunderstood and the victims.\n​\nNeedless to say, I did not like Ellie, nor did I feel her forgiveness or redemption were deserved.\n\nWhat kept me going was Homa. Stepping into her perspective at the end strips away all of Ellie’s petty excuses and forces you to sit with the grief that there is no real happy ending to be had. Homa endures prison, torture, and decades of dangerous resistance in Iran while Ellie lives safely abroad. Reading it made me reflect deeply on my own place as a woman. How easily we can forget the cost of our freedom across generations! Even while we inherit the victories our mothers' cries won for us, even while we stand on the sacrifices of the women who bled for us. Still, we are cubs to their lionesses, and one day we will take up their crowns.\n\n4.5/5.",
+   "quote": "Someday, you and me-we'll do great things. We'll live life for ourselves. And we will help others. We are cubs now, maybe. But we will grow to be lionesses. Strong women who make things happen.",
+   "private": false,
+   "links": [
+    {
+     "to": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
+     "why": ""
+    },
+    {
+     "to": "The Master’s Tools Will Never Dismantle the Master’s House",
+     "why": "Women of upper class and lower class each lack the same rights, but the upper class women are deluded into upholding the oppressive regime because of the meagre privileges they get.",
+     "kind": "theme"
+    },
+    {
+     "to": "Woman at Point Zero",
+     "why": "Despite women having excellent skills, they are ultimately relegated into roles \"approved\" by men.",
+     "kind": "context"
+    },
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
+     "kind": "context"
+    }
+   ]
+  },
+  {
+   "id": "Politics and English Language",
+   "title": "Politics and English Language",
+   "short": "Politics and English Language",
+   "author": "George Orwell",
+   "status": "read",
+   "rating": 4,
+   "genre": "Language",
+   "type": "essay",
+   "finished": "2026-12-05",
+   "added": "2026-12-04",
+   "review": "This essay explores in further detail the effects that language has on how we think and express our views. I only wish that it spent more time expanding on how exactly language reduces our field of vision in how we understand the world.",
+   "quote": "Political language (...) is designed to make lies sound truthful and murder respectable, and to give an appearance of solidity to pure wind.",
+   "private": false,
+   "links": [
+    {
+     "to": "1984",
+     "why": "This is the basis of the fictional language of Newspeak in which words are usedd as a method of political control.",
+     "kind": "author"
+    }
+   ]
+  },
+  {
    "id": "The Grand Inquisitor",
    "title": "The Grand Inquisitor",
    "short": "The Grand Inquisitor",
@@ -143,44 +241,6 @@
    ]
   },
   {
-   "id": "Politics and English Language",
-   "title": "Politics and English Language",
-   "short": "Politics and English Language",
-   "author": "George Orwell",
-   "status": "read",
-   "rating": 4,
-   "genre": "Language",
-   "type": "essay",
-   "finished": "2026-12-05",
-   "added": "2026-12-04",
-   "review": "This essay explores in further detail the effects that language has on how we think and express our views. I only wish that it spent more time expanding on how exactly language reduces our field of vision in how we understand the world.",
-   "quote": "Political language (...) is designed to make lies sound truthful and murder respectable, and to give an appearance of solidity to pure wind.",
-   "private": false,
-   "links": [
-    {
-     "to": "1984",
-     "why": "This is the basis of the fictional language of Newspeak in which words are usedd as a method of political control.",
-     "kind": "author"
-    }
-   ]
-  },
-  {
-   "id": "Why Does He Do That",
-   "title": "Why Does He Do That",
-   "short": "Why Does He Do That",
-   "author": "Lundy Bancroft",
-   "status": "read",
-   "rating": 5,
-   "genre": "Psychology",
-   "type": "book",
-   "finished": "2026-11-13",
-   "added": "2026-12-03",
-   "review": "A harrowing mirror of the reality that I had escaped. My therapist recommended this read, and in some ways it was both validating and disconcerting to see the patterns that defined my relationship so clearly laid out. A playbook for the torment that I experienced for five years.\n\nTo read it is to come face to face that the behavior you tolerated, explained away, swallowed, accepted, made peace with--was and always had been crafted to pin you down and make you subservient. My brain has changed irrevocably following the years of abuse; the way I process, think, conceive of the world and relationships, all of it has twisted.\n\nBut there is hope in recognizing these patterns, to know that what I experienced does not define my future. I have overcome, and you can too.",
-   "quote": "The abuser is afraid of what his partner may discover if she succeeds in getting a respite from his control. She may see how good it feels to live without put-downs and pressure. She may notice that there are other people in the world, both men and women, who respect her and treat her well, and may even observe that some of her female friends are treated as equals by their partners. She may start to think her own thoughts, without him there to monitor her reflections and channel them towards the views he wants her to have. Above all, she might discover how much better off she is without him.",
-   "private": false,
-   "links": []
-  },
-  {
    "id": "The Handmaid's Tale",
    "title": "The Handmaid's Tale",
    "short": "The Handmaid's Tale",
@@ -196,19 +256,28 @@
    "private": false,
    "links": [
     {
-     "to": "Woman at Point Zero",
-     "why": "Inspired by similar events.",
-     "kind": "context"
+     "to": "Rereading The Handmaid’s Tale, One Month Into the Trump Era",
+     "why": ""
     },
     {
-     "to": "The Lion Women of Tehran",
-     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
+     "to": "The Master’s Tools Will Never Dismantle the Master’s House",
+     "why": "Women divided by role in Gilead see each other a adversaries and enemies, which is what Gilead uses to enforce these roles in a circular tragedy.",
+     "kind": "theme"
+    },
+    {
+     "to": "Woman at Point Zero",
+     "why": "Gilead broke down the role of women into sectors, and similarly, the woman is defined by the purpose of their body in Point Zero.",
      "kind": "context"
     },
     {
      "to": "The Ones Who Walk Away From Omelas",
      "why": "Omelas functions because citizens rationalize the abuse. Gilead runs on the same rationalization that handmaids are a necessary evil to save a dying society.",
      "kind": "theme"
+    },
+    {
+     "to": "The Lion Women of Tehran",
+     "why": "Atwood was inspired by the events in Iran when writing Gilead. Another example of rights being lost as future generations become complacent.",
+     "kind": "context"
     },
     {
      "to": "1984",
@@ -223,60 +292,29 @@
    ]
   },
   {
-   "id": "Things Fall Apart",
-   "title": "Things Fall Apart",
-   "short": "Things Fall Apart",
-   "author": "Chinua Achebe",
+   "id": "Amusing Ourselves to Death",
+   "title": "Amusing Ourselves to Death",
+   "short": "Amusing Ourselves to Death",
+   "author": "Neil Postman",
    "status": "read",
-   "rating": 3.25,
-   "genre": "Colonialism",
-   "type": "book",
-   "finished": "2026-11-25",
-   "added": "2026-12-03",
-   "review": "The first half of Things Fall Apart is not a page-turner. The protagonist is not meant to be endearing, but his plight within the context of colonial expansion IS compelling and was the reason I picked up the book. In truth, it was really the second half that I looked forward to, anticipating that once the white man arrives everything would go sideways.\n\nBut the white man's arrival was ultimately secondary to the story. Once I finished, I most appreciated how it approached masculinity and feminity.\n\nAt its core, I'd say this is a novel about toxic masculinity—specifically, the rejection of feminine ideals and what that does to a man, his children, and his society. The protagonist's clan's morality is built on a balance between womanhood and manhood, yet the protagonist willfully cuts out any \"feminine\" emotion or action out of a deep-rooted terror of becoming his father: an untitled, and therefore, in the clan's esteem, a feminine man.\n\nEvery time our protagonist transgresses, he commits a moral/spiritual or \"female\" crime because he takes the most extreme masculine approach in fear of anyone thinking him \"feminine.\"\n\nI see his final act not as defiance, but as a rejection of the masculine. He didn't choose to fight. In the end, he does to his father's religion the exact same thing his son does to his.\n\n3.25/5 for the slow read. But the premise and themes of the book will have you thinking for days.",
-   "quote": "It's true that a child belongs to its father. But when a father beats his child, it seeks sympathy in its mother's hut. A man belongs to his fatherland when things are good and life is sweet. But when there is sorrow and bitterness he finds refuge in his motherland. Your mother is there to protect you. She is buried there. And that is why we say that mother is supreme.",
-   "private": false,
-   "links": []
-  },
-  {
-   "id": "Brave New World",
-   "title": "Brave New World",
-   "short": "Brave New World",
-   "author": "Aldous Huxley",
-   "status": "read",
-   "rating": 2,
+   "rating": 3,
    "genre": "Dystopia",
-   "type": "book",
-   "finished": "2026-12-02",
-   "added": "2026-12-03",
-   "review": "Brave New World is as wide as the ocean and as shallow as a puddle. The prose is all over the place—inconsistent and jarring, filled with comma splices and strange Proper Nouns That Exude False Grandiosity. The worldbuilding is done chiefly by numbering the people, the bottles from which they were brewed, and the number of times a slogan is repeated to them during infancy. If \"show, don't tell\" were a sin, Brave New World would be in hell with the worst of them.\n\nEven if you muddle through all the clunky prose and poor structure, congratulations: you're rewarded with a mess of a plot with very little throughline. For much of the book, you're exploring a deeply hedonistic world addicted to sex and drugs as blockers of genuine thought and connection. It's a scary world in its extremes. Yet at the very climax it teases across its pages, it diverts into a strange discussion about godhood that really feels like Huxley talking to himself through the puppet figures of his characters. Apparently, he wrote BNW in four months—and I daresay you can tell. A red pen and some rumination could have brought real cohesion to this otherwise scattered mess\n\n2/5 stars. I can appreciate its place among the classics, but I lament the poor execution of such a clever idea.",
-   "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
+   "type": "essay",
+   "finished": "2026-12-08",
+   "added": "2026-12-07",
+   "review": "This book rings just as true in our age of algorithms and social media as it did in the time of television, and it'll  likely stay relevant long after the world moves on to whatever form of knowledge distribution comes next.\n\n​But after laying out a sharp, compelling premise early on, the book repeatedly circles back over the exact same thing across multiple chapters. The reading is padded with examples and tangents that feel like byroads in a labyrinth we’ve already traversed several times, all leading toward cheese we’ve already eaten. Combined with a dreary, monotonous academic style, staying focused was a challenge.\n\n​But I genuinely appreciated the message and its staying power, even if getting through the prose felt like a slog.\n\n​3/5 stars.",
+   "quote": "Theirs was a \"language\" that denied interconnectedness, proceeded without context, argued the irrelevance of history, explained nothing, and offered fascination in place of complexity and coherence. Theirs was a duet of image and instancy, and together they played the tune of a new kind of public discourse in America.",
    "private": false,
    "links": [
     {
-     "to": "Amusing Ourselves to Death",
-     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
+     "to": "1984",
+     "why": "Postman explains that Orwell's vision of the future is unlikely.",
      "kind": "context"
     },
     {
-     "to": "The Ones Who Walk Away From Omelas",
-     "why": "Both societies achieve peace through the complete dehumanization and abuse of others within the society (Basement Child vs the Epsilons), who are conditioned and sacrificed to create a happy society for the upper crust.",
-     "kind": "theme"
-    },
-    {
-     "to": "The Grand Inquisitor",
-     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs? A much better exploration of human free will vs suffering than BNW.",
-     "kind": "theme"
-    },
-    {
-     "to": "The Handmaid's Tale",
-     "why": "Woman's body seen as a vessel for man's needs.",
-     "kind": "theme"
-    },
-    {
-     "to": "1984",
-     "why": "Two ways to control a society. 1984 where knowledge is outlawed, and BNW where knowledge is superfluous.",
-     "kind": "theme"
+     "to": "Brave New World",
+     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
+     "kind": "context"
     }
    ]
   },
@@ -296,18 +334,8 @@
    "private": false,
    "links": [
     {
-     "to": "Amusing Ourselves to Death",
-     "why": "Postman explains that Orwell's vision of the future is unlikely.",
-     "kind": "context"
-    },
-    {
      "to": "The Ones Who Walk Away From Omelas",
      "why": "The Party uses torture and surveillance to force citizens into doublethink (knowing something is false/monstrous while simultaneously accepting it as correct), which is exactly what happens in Omelas where the citizens voluntarily perform doublethink to rationalize the atrocity committed against the Basement Child.",
-     "kind": "theme"
-    },
-    {
-     "to": "The Grand Inquisitor",
-     "why": "Massive bureaucratic endeavors to fulfil the institution's vision of human needs that ends up running on rigidity rather than compassion.",
      "kind": "theme"
     },
     {
@@ -316,12 +344,64 @@
      "kind": "author"
     },
     {
+     "to": "The Grand Inquisitor",
+     "why": "Massive bureaucratic endeavors to fulfil the institution's vision of human needs that ends up running on rigidity rather than compassion.",
+     "kind": "theme"
+    },
+    {
      "to": "The Handmaid's Tale",
      "why": "Knowledge outlawed to limit power among the oppressed.",
      "kind": "theme"
     },
     {
+     "to": "Amusing Ourselves to Death",
+     "why": "Postman explains that Orwell's vision of the future is unlikely.",
+     "kind": "context"
+    },
+    {
      "to": "Brave New World",
+     "why": "Two ways to control a society. 1984 where knowledge is outlawed, and BNW where knowledge is superfluous.",
+     "kind": "theme"
+    }
+   ]
+  },
+  {
+   "id": "Brave New World",
+   "title": "Brave New World",
+   "short": "Brave New World",
+   "author": "Aldous Huxley",
+   "status": "read",
+   "rating": 2,
+   "genre": "Dystopia",
+   "type": "book",
+   "finished": "2026-12-02",
+   "added": "2026-12-03",
+   "review": "Brave New World is as wide as the ocean and as shallow as a puddle. The prose is all over the place—inconsistent and jarring, filled with comma splices and strange Proper Nouns That Exude False Grandiosity. The worldbuilding is done chiefly by numbering the people, the bottles from which they were brewed, and the number of times a slogan is repeated to them during infancy. If \"show, don't tell\" were a sin, Brave New World would be in hell with the worst of them.\n\nEven if you muddle through all the clunky prose and poor structure, congratulations: you're rewarded with a mess of a plot with very little throughline. For much of the book, you're exploring a deeply hedonistic world addicted to sex and drugs as blockers of genuine thought and connection. It's a scary world in its extremes. Yet at the very climax it teases across its pages, it diverts into a strange discussion about godhood that really feels like Huxley talking to himself through the puppet figures of his characters. Apparently, he wrote BNW in four months—and I daresay you can tell. A red pen and some rumination could have brought real cohesion to this otherwise scattered mess\n\n2/5 stars. I can appreciate its place among the classics, but I lament the poor execution of such a clever idea.",
+   "quote": "The mockery made him feel an outsider; and feeling an outsider he behaved like one, which increased the prejudice against him and intensified the contempt and hostility aroused by his physical defects.",
+   "private": false,
+   "links": [
+    {
+     "to": "The Ones Who Walk Away From Omelas",
+     "why": "Both societies achieve peace through the complete dehumanization and abuse of others within the society (Basement Child vs the Epsilons), who are conditioned and sacrificed to create a happy society for the upper crust.",
+     "kind": "theme"
+    },
+    {
+     "to": "The Grand Inquisitor",
+     "why": "Do human beings actually want freedom if it comes with suffering, or will they happily trade agency for a fulfillment of their basic needs? A much better exploration of human free will vs suffering than BNW.",
+     "kind": "theme"
+    },
+    {
+     "to": "The Handmaid's Tale",
+     "why": "Woman's body seen as a vessel for man's needs.",
+     "kind": "theme"
+    },
+    {
+     "to": "Amusing Ourselves to Death",
+     "why": "Postman explains that the Huxleyan future is far more likely given the change in communication and information dissemination methods.",
+     "kind": "context"
+    },
+    {
+     "to": "1984",
      "why": "Two ways to control a society. 1984 where knowledge is outlawed, and BNW where knowledge is superfluous.",
      "kind": "theme"
     }
