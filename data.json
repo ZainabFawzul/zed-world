@@ -50,7 +50,8 @@
     },
     {
      "to": "Kim Ji-Young, Born 1982",
-     "why": ""
+     "why": "Women in the workplace must conform to what men want within the workplace, and anything outside of that and men may want to take you down a peg.",
+     "kind": "theme"
     }
    ]
   },
@@ -139,7 +140,8 @@
     },
     {
      "to": "Kim Ji-Young, Born 1982",
-     "why": ""
+     "why": "While there's an illusion of progress with laws and rules passing, the cultural values and sentiments are harder to root out.",
+     "kind": "theme"
     }
    ]
   },
@@ -262,21 +264,24 @@
    "type": "book",
    "finished": "2026-12-15",
    "added": "2026-12-14",
-   "review": "This book is a nature documentary of the everywoman, regardless of where she was born. I grew up in the western world but come from a south-asian immigrant family where many of the \"small papercuts\" explored in the book are commonplace.",
+   "review": "This book is a nature documentary of the everywoman, regardless of where she was born. It perfectly captures the \"thousand little paper cuts\" of injustice that women face in family life, education, the workplace, and society as a whole.\n\nThroughout the story, men are completely oblivious to the realities and sacrifices women make, yet hyper-aware of any tiny accommodation—which they immediately use to write women off. Whenever a woman actually needs help, it’s always another woman stepping up, never a man. At best, men are passive and uninvolved, refusing to give up even a fraction of their comfort to help someone else. At the same time, the book shows how women themselves aren't immune to ingrained misogyny and can end up policing each other.\n\nI completely sympathized with the main character. Trying to navigate it all feels like a double-edged sword: proving you're capable within a male-centric status quo just validates an unfair system, while stepping outside of it to set a different example for other women gets you written off.\n\nI love a powerful ending, and this book delivered. Realizing the whole story is a compilation of notes written by a psychiatrist thrilled me—it suddenly made the clinical tone make complete sense. Discovering that the psychiatrist is a man, however, was a shock. The book is written in such a sympathetic, understanding voice that finding out it was a man all along—and not just any man, but one who recognizes the unfairness in his own life and still upholds those toxic views when it benefits him—perfectly encapsulates the premise of the entire book.",
    "quote": "The world had changed a great deal, but the little rules, contracts, and customs had not, which meant the world hadn't actually changed at all.",
    "private": false,
    "links": [
     {
      "to": "The Lion Women of Tehran",
-     "why": ""
+     "why": "While there's an illusion of progress with laws and rules passing, the cultural values and sentiments are harder to root out.",
+     "kind": "theme"
     },
     {
      "to": "The Handmaid's Tale",
-     "why": ""
+     "why": "Society divides women and makes them curry for minor privileges by sacrificing camaraderie between women.",
+     "kind": "theme"
     },
     {
      "to": "Woman at Point Zero",
-     "why": ""
+     "why": "Women in the workplace must conform to what men want within the workplace, and anything outside of that and men may want to take you down a peg.",
+     "kind": "theme"
     }
    ]
   },
@@ -322,7 +327,8 @@
     },
     {
      "to": "Kim Ji-Young, Born 1982",
-     "why": ""
+     "why": "Society divides women and makes them curry for minor privileges by sacrificing camaraderie between women.",
+     "kind": "theme"
     },
     {
      "to": "1984",
