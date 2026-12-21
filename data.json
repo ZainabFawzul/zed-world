@@ -1,7 +1,32 @@
 {
  "title": "Zed World",
- "generated": "2026-12-16",
+ "generated": "2026-12-21",
  "books": [
+  {
+   "id": "The Joys of Motherhood",
+   "title": "The Joys of Motherhood",
+   "short": "The Joys of Motherhood",
+   "author": "",
+   "status": "currently-reading",
+   "rating": null,
+   "genre": "Womanhood",
+   "type": "book",
+   "finished": "",
+   "added": "2026-12-21",
+   "review": "",
+   "quote": "",
+   "private": false,
+   "links": [
+    {
+     "to": "Things Fall Apart",
+     "why": ""
+    },
+    {
+     "to": "Kim Ji-Young, Born 1982",
+     "why": ""
+    }
+   ]
+  },
   {
    "id": "Why Does He Do That",
    "title": "Why Does He Do That",
@@ -101,7 +126,12 @@
    "review": "The first half of Things Fall Apart is not a page-turner. The protagonist is not meant to be endearing, but his plight within the context of colonial expansion IS compelling and was the reason I picked up the book. In truth, it was really the second half that I looked forward to, anticipating that once the white man arrives everything would go sideways.\n\nBut the white man's arrival was ultimately secondary to the story. Once I finished, I most appreciated how it approached masculinity and feminity.\n\nAt its core, I'd say this is a novel about toxic masculinity—specifically, the rejection of feminine ideals and what that does to a man, his children, and his society. The protagonist's clan's morality is built on a balance between womanhood and manhood, yet the protagonist willfully cuts out any \"feminine\" emotion or action out of a deep-rooted terror of becoming his father: an untitled, and therefore, in the clan's esteem, a feminine man.\n\nEvery time our protagonist transgresses, he commits a moral/spiritual or \"female\" crime because he takes the most extreme masculine approach in fear of anyone thinking him \"feminine.\"\n\nI see his final act not as defiance, but as a rejection of the masculine. He didn't choose to fight. In the end, he does to his father's religion the exact same thing his son does to his.\n\n3.25/5 for the slow read. But the premise and themes of the book will have you thinking for days.",
    "quote": "It's true that a child belongs to its father. But when a father beats his child, it seeks sympathy in its mother's hut. A man belongs to his fatherland when things are good and life is sweet. But when there is sorrow and bitterness he finds refuge in his motherland. Your mother is there to protect you. She is buried there. And that is why we say that mother is supreme.",
    "private": false,
-   "links": []
+   "links": [
+    {
+     "to": "The Joys of Motherhood",
+     "why": ""
+    }
+   ]
   },
   {
    "id": "The Lion Women of Tehran",
@@ -268,6 +298,10 @@
    "quote": "The world had changed a great deal, but the little rules, contracts, and customs had not, which meant the world hadn't actually changed at all.",
    "private": false,
    "links": [
+    {
+     "to": "The Joys of Motherhood",
+     "why": ""
+    },
     {
      "to": "The Lion Women of Tehran",
      "why": "While there's an illusion of progress with laws and rules passing, the cultural values and sentiments are harder to root out.",
