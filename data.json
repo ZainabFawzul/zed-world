@@ -1,29 +1,47 @@
 {
  "title": "Zed World",
- "generated": "2026-12-21",
+ "generated": "2026-12-23",
  "books": [
   {
-   "id": "The Joys of Motherhood",
-   "title": "The Joys of Motherhood",
-   "short": "The Joys of Motherhood",
-   "author": "Buchi Emecheta",
+   "id": "Beloved",
+   "title": "Beloved",
+   "short": "Beloved",
+   "author": "Toni Morrison",
    "status": "currently-reading",
    "rating": null,
    "genre": "Womanhood",
    "type": "book",
    "finished": "",
-   "added": "2026-12-21",
+   "added": "2026-12-23",
    "review": "",
    "quote": "",
+   "private": false,
+   "links": []
+  },
+  {
+   "id": "The Joys of Motherhood",
+   "title": "The Joys of Motherhood",
+   "short": "The Joys of Motherhood",
+   "author": "Buchi Emecheta",
+   "status": "read",
+   "rating": 3.5,
+   "genre": "Womanhood",
+   "type": "book",
+   "finished": "2026-12-22",
+   "added": "2026-12-21",
+   "review": "This is a brutal look at a self-sustaining cycle where boys are raised as the sole hope of the family and women are expected to sacrifice everything for male legacy. Worst of all, women are recruited to police and uphold the system that traps them and discards them.\n\nI particularly appreciated the role that both colonialism and traditional patriarchy play as flip sides of the coin of female oppression.  In traditional village life, motherhood was rough but at the very least it came with clear community support and social protections. Colonial Lagos, and by extension our modern society, requires women to carry the weight of both worlds: the traditional expectation of bearing children and the capitalist economical pressure of providing for them. It struck me how painfully relevant this is today with women taking up half of the workforce, still earning less, and yet also being expected to do the majority of the childcare.\n\nI quite enjoyed the ending as well: dying alone on the street only to be turned into a fertility spirit. Even in death, society won't let a woman rest, and so her silence becomes the final verdict that none of it was worth it.\n\n3.5/5. The pacing was slow, but otherwise this is quite the memorable story.",
+   "quote": "It was not fair, she felt, the way men cleverly used a woman’s sense of responsibility to actually enslave her. They knew that a traditional wife like herself would never dream of leaving her children.",
    "private": false,
    "links": [
     {
      "to": "Things Fall Apart",
-     "why": ""
+     "why": "Both stories show the complex patriarchal social rules that held together pre-colonization Igbo tribes and how that exacerbated the post-colonization transition in Nigeria.",
+     "kind": "context"
     },
     {
      "to": "Kim Ji-Young, Born 1982",
-     "why": ""
+     "why": "The generational neglect of daughters in favor of sons to build the family legacy, only to ultimately have the daughters benefit the family instead of the sons.",
+     "kind": "theme"
     }
    ]
   },
@@ -129,7 +147,8 @@
    "links": [
     {
      "to": "The Joys of Motherhood",
-     "why": ""
+     "why": "Both stories show the complex patriarchal social rules that held together pre-colonization Igbo tribes and how that exacerbated the post-colonization transition in Nigeria.",
+     "kind": "context"
     }
    ]
   },
@@ -300,7 +319,8 @@
    "links": [
     {
      "to": "The Joys of Motherhood",
-     "why": ""
+     "why": "The generational neglect of daughters in favor of sons to build the family legacy, only to ultimately have the daughters benefit the family instead of the sons.",
+     "kind": "theme"
     },
     {
      "to": "The Lion Women of Tehran",
